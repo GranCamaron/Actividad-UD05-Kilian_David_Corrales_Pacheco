@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="usuarios.xsd" type="application/xml" schematypens="http://www.w3.org/2001/XMLSchema"?>
+
+<usuarios>
+    <usuario id="1">
+        <nombre>Huiqi</nombre>
+        <email>huiqi@gmail.com</email>
+        <telefono>612345678</telefono>
+        <codigoPostal>28001</codigoPostal>
+        <contrasena>Huiqi123!</contrasena>
+    </usuario>
+
+    <usuario id="2">    
+        <nombre>David</nombre>
+        <email>mundeivid@gmail.com</email>
+        <telefono>634567890</telefono>
+        <codigoPostal>28010</codigoPostal>
+        <contrasena>DavidFlame2!</contrasena>
+    </usuario>
+
+    <usuario id="3">
+        <nombre>Martin</nombre>
+        <email>ray@gmail.com</email>
+        <telefono>645678901</telefono>
+        <codigoPostal>32001</codigoPostal>
+        <contrasena>Hermanoide2008</contrasena>
+    </usuario>
+
+    <usuario id="4">
+        <nombre>Fernando</nombre>
+        <email>fernandez@gmail.com</email>
+        <telefono>667890123</telefono>
+        <codigoPostal>19001</codigoPostal>
+        <contrasena>Fernando123</contrasena>
+    </usuario>
+
+    <usuario id="5">    
+        <nombre>Mario</nombre>
+        <email>marolo@gmail.com</email>
+        <telefono>656789012</telefono>
+        <codigoPostal>28020</codigoPostal>
+        <contrasena>Mario456</contrasena>
+    </usuario>
+
+    <usuario id="6">
+        <nombre>Miguel Angela</nombre>
+        <email>migueldebano@gmail.com</email>
+        <telefono>612345679</telefono>
+        <codigoPostal>41001</codigoPostal>
+        <contrasena>Miguel123</contrasena>
+    </usuario>
+
+</usuarios>
